@@ -79,9 +79,38 @@
   if (nextBtn) nextBtn.addEventListener("click", () => goToSlide(current + 1));
 
   /* --------------------------------------------------------------------------
-     4. Single-Page Case Study Modal (All 6 Projects)
+     4. Single-Page Case Study Modal (All 7 Projects)
      -------------------------------------------------------------------------- */
   const PROJECTS = {
+    "isotonic-budget": {
+      eyebrow: "Marketing Analytics · SQL · Python · Power BI",
+      title: "Where and When Should an Isotonic Drink Brand Spend Its Budget?",
+      meta: "Personal portfolio project (2026) · Google Trends, NASA POWER weather, BPS SUPAS 2025 population, Kalender Lari race calendar",
+      metrics: [
+        ["24.1%", "of the budget to West Java"],
+        ["262 weeks", "of Google search data"],
+        ["12 weeks", "forecast for 6 provinces"],
+        ["3.4%", "lower forecast error, but could be luck"]
+      ],
+      summary: "An isotonic drink brand has a fixed marketing budget for the next 12 weeks. I built a SQLite database of weekly search interest, weather, Ramadan dates, running events, and population, tested nine forecasting models in Python, and turned the result into a Power BI dashboard where the user sets the budget and how much search interest counts against population.",
+      findings: [
+        "With interest and population weighted equally, the budget splits into West Java 24.1%, East Java 21.6%, Central Java 19.7%, Banten 12.2%, Bali 11.6%, and Jakarta 10.8%.",
+        "East Java is the safest choice: it ranks second at every weight I tested. Bali is a test market, because its share runs from 2.8% to 20.4% depending on the weight.",
+        "Interest is forecast to rise into mid-March 2027, but timing matters less than place: the busiest week gets about 26% more than the quietest.",
+        "On a year it had never seen, the forecast's error was 3.4% smaller than a plain 52-week average. That gain is small enough to be luck.",
+        "Search interest is not sales. The dashboard suggests where to start, and cannot say what the budget will earn."
+      ],
+      images: [
+        "assets/images/isotonic-budget-plan.png",
+        "assets/images/isotonic-market-insight.png",
+        "assets/images/isotonic-trust.png"
+      ],
+      links: [
+        { label: "Dashboard (PDF)", href: "assets/files/isotonic_budget_dashboard.pdf", download: true, primary: true },
+        { label: "SQL Script (.sql)", href: "assets/files/isotonic_budget_analytics.sql", download: true },
+        { label: "Forecast Code (.py)", href: "assets/files/isotonic_forecast.py", download: true }
+      ]
+    },
     "ev-charging": {
       eyebrow: "Featured Project · Power BI · DAX · Python · Excel",
       title: "EV Charging Stations in Indonesia",
